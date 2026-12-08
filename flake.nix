@@ -2,8 +2,8 @@
   description = "A flake to develop Natskell";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
-    flake-utils.url = "github:numtide/flake-utils/master";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
+    flake-utils.url = "github:numtide/flake-utils";
   };
 
   outputs = { self, nixpkgs, flake-utils }: 
