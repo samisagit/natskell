@@ -324,7 +324,7 @@ collectExpiredCallbacks now = go []
                       actions' =
                         maybe
                           actions
-                          ((: actions) . ($ Nothing) . deliverMessage)
+                          ((: actions) . flip deliverMessage Nothing)
                           callback
                   in go actions' state'
 
